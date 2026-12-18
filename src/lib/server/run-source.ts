@@ -10,6 +10,7 @@ import { createLimiter, errorMessage, fetchJson, fetchText } from './http';
 import { MemoryCache } from './cache';
 import { normalizeJob } from '@/lib/normalize';
 import { prefilterJobs } from '@/lib/search/prefilter';
+import { matchLocation } from '@/lib/geo/match';
 
 const resultCache = new MemoryCache<SourceSearchResponse>(300);
 
@@ -49,6 +50,8 @@ export function parseSearchParams(q: string | null): SourceSearchParams {
       : [],
     maxAgeDays:
       typeof input.maxAgeDays === 'number' && input.maxAgeDays > 0 ? Math.min(input.maxAgeDays, 3650) : null,
+    minAgeDays:
+      typeof input.minAgeDays === 'number' && input.minAgeDays > 0 ? Math.min(input.minAgeDays, 3650) : null,
     page: typeof input.page === 'number' && input.page >= 1 ? Math.floor(input.page) : 1,
     limit: typeof input.limit === 'number' ? Math.max(10, Math.min(1000, Math.floor(input.limit))) : 300,
     customBoards: Array.isArray(input.customBoards)
@@ -68,6 +71,7 @@ function cacheKey(sourceId: string, p: SourceSearchParams): string {
     l: p.locations.map((l) => l.id).sort(),
     w: [...p.workplace].sort(),
     d: p.maxAgeDays,
+    md: p.minAgeDays ?? null,
     pg: p.page,
     lim: p.limit,
     b: p.customBoards.map((b) => `${b.ats}:${b.slug}`).sort(),
@@ -90,7 +94,18 @@ function base(sourceId: string, start: number): Omit<SourceSearchResponse, 'stat
   };
 }
 
-export function makeContext(adapter: SourceAdapter, signal: AbortSignal, warnings: string[], counter: { n: number }): AdapterContext {
+export interface ClientInfo {
+  ip: string | null;
+  userAgent: string | null;
+}
+
+export function makeContext(
+  adapter: SourceAdapter,
+  signal: AbortSignal,
+  warnings: string[],
+  counter: { n: number },
+  client: ClientInfo | null = null,
+): AdapterContext {
   return {
     signal,
     fetchJson: (url, opts) => {
@@ -101,12 +116,14 @@ export function makeContext(adapter: SourceAdapter, signal: AbortSignal, warning
       counter.n++;
       return fetchText(url, { timeoutMs: Math.min(adapter.def.timeoutMs, 20000), ...opts, signal });
     },
-    limit: createLimiter(12),
+    limit: createLimiter(20),
     warn: (m) => {
       if (warnings.length < 20) warnings.push(m);
     },
     env: process.env,
     now: new Date(),
+    clientIp: client?.ip ?? null,
+    clientUserAgent: client?.userAgent ?? null,
   };
 }
 
@@ -132,10 +149,42 @@ export function normalizeAll(adapter: SourceAdapter, raws: RawJobInput[], now: D
   return jobs;
 }
 
+/**
+ * Cut an over-long result list to params.limit. Location filtering happens on the
+ * client, so jobs matching the searched locations (or remote roles open to them)
+ * are kept first; within each group the most recent postings win.
+ */
+function capJobs(jobs: Job[], params: SourceSearchParams): Job[] {
+  const locs = params.locations ?? [];
+  const includeRemote = !params.workplace?.length || params.workplace.includes('remote');
+  const inLocation = new Map<Job, boolean>();
+  if (locs.length) {
+    for (const j of jobs) {
+      let ok = false;
+      try {
+        ok = matchLocation(j, locs, [], { includeRemote }).match;
+      } catch {
+        ok = false;
+      }
+      inLocation.set(j, ok);
+    }
+  }
+  return [...jobs]
+    .sort((a, b) => {
+      if (locs.length) {
+        const d = Number(inLocation.get(b)) - Number(inLocation.get(a));
+        if (d) return d;
+      }
+      return (b.postedAt ?? '').localeCompare(a.postedAt ?? '');
+    })
+    .slice(0, params.limit);
+}
+
 export async function runSourceSearch(
   sourceId: string,
   params: SourceSearchParams,
   clientSignal?: AbortSignal,
+  client: ClientInfo | null = null,
 ): Promise<SourceSearchResponse> {
   const start = Date.now();
   const adapter = getAdapter(sourceId);
@@ -170,17 +219,19 @@ export async function runSourceSearch(
   const warnings: string[] = [];
   const counter = { n: 0 };
   try {
-    const ctx = makeContext(adapter, controller.signal, warnings, counter);
+    const ctx = makeContext(adapter, controller.signal, warnings, counter, client);
     const result = await adapter.search(params, ctx);
     const now = new Date();
     const normalized = normalizeAll(adapter, result.jobs ?? [], now, warnings);
     const filtered = prefilterJobs(normalized, params);
     let jobs = filtered;
     if (jobs.length > params.limit) {
-      warnings.push(`Showing the ${params.limit} most recent of ${jobs.length} matching listings from this source.`);
-      jobs = [...jobs]
-        .sort((a, b) => (b.postedAt ?? '').localeCompare(a.postedAt ?? ''))
-        .slice(0, params.limit);
+      jobs = capJobs(jobs, params);
+      warnings.push(
+        params.locations.length
+          ? `Showing ${params.limit} of ${filtered.length} matching listings from this source: jobs in your locations first, then the most recent.`
+          : `Showing the ${params.limit} most recent of ${filtered.length} matching listings from this source.`,
+      );
     }
     const response: SourceSearchResponse = {
       sourceId,

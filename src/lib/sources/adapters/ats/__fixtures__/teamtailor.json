@@ -1,0 +1,94 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Teamtailor",
+  "home_page_url": "https://career.teamtailor.com/jobs",
+  "items": [
+    {
+      "id": "87bf4458-c896-4582-b7bd-ebcd2bb5cbcd",
+      "title": "Customer Support Agent - Finnish/English Speaking",
+      "url": "https://career.teamtailor.com/jobs/8909399-customer-support-agent-finnish-english-speaking",
+      "date_published": "2026-12-18T09:13:51+01:00",
+      "content_html": "<figure><lite-youtube videoid=\"sc-TJB8qo00\" title=\"Play: Video\" posterquality=\"sddefault\"></lite-youtube></figure><h4><strong>Join us to shape the future!</strong></h4><p>Teamtailor is a global Employer Branding and ATS SaaS platform used by over 13,000 companies, 250,000 users, and available in 90 countries worldwide. 🌍</p><p>Working at<a target=\"_blank\" href=\"https://www.teamtailor.com/en/\"> Te",
+      "_jobposting": {
+        "@context": "http://schema.org/",
+        "@type": "JobPosting",
+        "title": "Customer Support Agent - Finnish/English Speaking",
+        "identifier": {
+          "@type": "PropertyValue",
+          "name": "Teamtailor",
+          "value": "8909399"
+        },
+        "datePosted": "2026-12-18T09:13:51+01:00",
+        "employmentType": "FULL_TIME",
+        "directApply": true,
+        "hiringOrganization": {
+          "@type": "Organization",
+          "name": "Teamtailor",
+          "sameAs": "https://career.teamtailor.com",
+          "logo": "https://images.teamtailor-cdn.com/images/s3/teamtailor-production/logotype-v3/image_uploads/c8c3f7c9-5cf9-4ef6-9554-652e97576f47/original.svg"
+        },
+        "baseSalary": {
+          "@type": "MonetaryAmount",
+          "currency": "EUR",
+          "value": {
+            "@type": "QuantitativeValue",
+            "unitText": "MONTH",
+            "value": "2700"
+          }
+        },
+        "jobLocation": [
+          {
+            "@type": "Place",
+            "address": {
+              "streetAddress": "Kalevankatu 9",
+              "addressLocality": "Helsinki",
+              "postalCode": "00100",
+              "addressCountry": "FI",
+              "addressRegion": "Europe",
+              "@type": "PostalAddress"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "6c05907f-9f6e-41ee-a0a3-4083ed2cc38d",
+      "title": "Sales Development Representative - North America",
+      "url": "https://career.teamtailor.com/jobs/8845258-sales-development-representative-north-america",
+      "date_published": "2026-12-05T00:00:00+01:00",
+      "content_html": "<figure><lite-youtube videoid=\"sc-TJB8qo00\" title=\"Play: Video\" posterquality=\"sddefault\"></lite-youtube></figure><h4><strong>Join us to shape the future!</strong></h4><p>Teamtailor is a global Employer Branding and ATS SaaS platform used by over 13,000 companies, 250,000 users, and available in 90 countries worldwide. 🌍</p><p>Working at <a target=\"_blank\" href=\"https://www.teamtailor.com/en/\">Te",
+      "_jobposting": {
+        "@context": "http://schema.org/",
+        "@type": "JobPosting",
+        "title": "Sales Development Representative - North America",
+        "identifier": {
+          "@type": "PropertyValue",
+          "name": "Teamtailor",
+          "value": "8845258"
+        },
+        "datePosted": "2026-12-05T00:00:00+01:00",
+        "employmentType": "FULL_TIME",
+        "directApply": true,
+        "hiringOrganization": {
+          "@type": "Organization",
+          "name": "Teamtailor",
+          "sameAs": "https://career.teamtailor.com",
+          "logo": "https://images.teamtailor-cdn.com/images/s3/teamtailor-production/logotype-v3/image_uploads/c8c3f7c9-5cf9-4ef6-9554-652e97576f47/original.svg"
+        },
+        "jobLocation": [
+          {
+            "@type": "Place",
+            "address": {
+              "streetAddress": "125 S Clark St",
+              "addressLocality": "Chicago",
+              "postalCode": "60603",
+              "addressCountry": "US",
+              "addressRegion": "North America",
+              "@type": "PostalAddress"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

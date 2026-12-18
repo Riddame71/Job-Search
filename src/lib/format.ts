@@ -126,9 +126,15 @@ export function formatRelative(iso: string | null | undefined, now = new Date())
   return new Date(iso).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
 }
 
+/** Parse ISO strings; date-only values (YYYY-MM-DD) are treated as local calendar dates, not UTC midnight. */
+function parseIsoLocal(iso: string): Date {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+  return m ? new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])) : new Date(iso);
+}
+
 export function formatDate(iso: string | null | undefined): string {
   if (!iso) return 'Unknown';
-  const d = new Date(iso);
+  const d = parseIsoLocal(iso);
   if (Number.isNaN(d.getTime())) return 'Unknown';
   return d.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
 }

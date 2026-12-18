@@ -1,0 +1,137 @@
+{
+ "offers": [
+  {
+   "title": "Branch Manager, France",
+   "position": 1682,
+   "location": "Paris, Île-de-France, France",
+   "cover_image": null,
+   "slug": "branch-manager-france",
+   "min_hours": 40,
+   "options_phone": "required",
+   "dynamic_fields": [],
+   "category_code": "banking",
+   "sharing_description": "At bunq, we're on a mission to Make Life Easy for our users by creating the most user-centric banking experience out there. In France, that means becoming a bank that's truly here, not just on paper. ",
+   "options_title": "off",
+   "country": "France",
+   "locations_question_type": "single_choice",
+   "locations": [
+    {
+     "id": 39996,
+     "name": "Paris",
+     "state": "Île-de-France",
+     "country": "France",
+     "city": "Paris",
+     "translations": {
+      "en": {
+       "name": "Paris",
+       "city": "Paris",
+       "postal_code": null,
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "FR",
+     "postal_code": null,
+     "state_code": "IDF",
+     "street": null,
+     "note": null
+    }
+   ],
+   "salary": {
+    "max": null,
+    "min": null,
+    "period": null,
+    "currency": null
+   },
+   "locations_question_required": true,
+   "hybrid": true,
+   "company_name": "bunq",
+   "options_photo": "off",
+   "mailbox_email": "job.cmd65@bunq.recruitee.com",
+   "created_at": "2026-12-10 16:12:27 UTC",
+   "postal_code": null,
+   "sharing_title": "Branch Manager, France",
+   "careers_url": "https://careers.bunq.com/o/branch-manager-france",
+   "updated_at": "2026-12-17 09:53:57 UTC",
+   "location_question_visible": false,
+   "description": "<p style=\"text-align:start;\">At bunq, we're on a mission to Make Life Easy for our users by creating the most user-centric banking experience out there. In France, that means becoming a bank that's truly here, not just on paper.</p><p style=\"text-align:start;\">That's where you come in. As our&nbsp;<",
+   "min_hours_per_week": "40",
+   "close_at": null,
+   "open_questions": [
+    {
+     "id": 4565072,
+     "position": 1,
+     "options": {},
+     "required": true,
+     "body": "What country do you currently live in?",
+     "kind": "string",
+     "open_question_options": []
+    },
+    {
+     "id": 4565073,
+     "position": 2,
+     "options": {},
+     "required": false,
+     "body": "<p>For this role, we’re not sponsoring visas at the moment.</p>\n<p><br />But no worries, you can explore exciting opportunities in the Netherlands or Türkiye instead! Check them out at <strong><strong><a target=\"_blank\" href=\"http://careers.bunq.com/\" rel=\"noopener\">careers.bunq.com</a> </strong></strong>🌍✨<br /></p>\n",
+     "kind": "infobox",
+     "open_question_options": []
+    },
+    {
+     "id": 4565074,
+     "position": 3,
+     "options": {},
+     "required": true,
+     "body": "Are you eligible to work in the country you're applying to, without requiring sponsorship or a visa?",
+     "kind": "single_choice",
+     "open_question_options": [
+      {
+       "id": 7037070,
+       "position": 0,
+       "body": "I do not require visa sponsorship",
+       "translations": {
+        "en": {
+         "body": "I do not require visa sponsorship"
+        }
+       }
+      },
+      {
+       "id": 7037071,
+       "position": 1,
+       "body": "I require visa sponsorship",
+       "translations": {
+        "en": {
+         "body": "I require visa sponsorship"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "options_salutation": "off",
+   "published_at": "2026-12-15 10:26:39 UTC",
+   "sharing_image": null,
+   "experience_code": "experienced",
+   "requirements": "<ul><li><p>You've been the primary named contact for a financial regulator, and know what the ACPR expects in practice.</p></li><li><p>You've delivered a regulated entity setup, license change or passporting project to a hard external deadline.</p></li><li><p>You know French AML/CFT requirements in ",
+   "country_code": "FR",
+   "options_cover_letter": "off",
+   "remote": false,
+   "state_name": "Île-de-France",
+   "tags": [],
+   "employment_type_code": "fulltime_permanent",
+   "max_hours_per_week": "40",
+   "max_hours": 40,
+   "highlight": null,
+   "guid": "cmd65",
+   "id": 2867588,
+   "careers_apply_url": "https://careers.bunq.com/o/branch-manager-france/c/new",
+   "state_code": "IDF",
+   "education_code": "professional",
+   "city": "Paris",
+   "department": "Support & Operations",
+   "status": "published",
+   "locations_question": "What is your preferred work location?",
+   "on_site": false,
+   "options_cv": "off"
+  }
+ ]
+}

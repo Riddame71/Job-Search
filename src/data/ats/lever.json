@@ -1,0 +1,434 @@
+[
+  {
+    "slug": "acronaviation",
+    "name": "Acron Aviation",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "agicap",
+    "name": "Agicap",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "thinkahead",
+    "name": "AHEAD",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "anavationllc",
+    "name": "AnaVation",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "anchorage",
+    "name": "Anchorage Digital",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "binance",
+    "name": "Binance",
+    "hq": "AE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "biointellisense",
+    "name": "Biointellisense",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bis",
+    "name": "BIS Safety Software",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "blablacar",
+    "name": "BlaBlaCar",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bosonai",
+    "name": "Boson AI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "CesiumAstro",
+    "name": "CesiumAstro",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cfsenergy",
+    "name": "Commonwealth Fusion Systems",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "contentsquare",
+    "name": "Contentsquare",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cred",
+    "name": "CRED",
+    "hq": "IN",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "crestoperations",
+    "name": "Crest Industries",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "crosscountry-consulting",
+    "name": "CrossCountry Consulting",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "crypto",
+    "name": "Crypto.com",
+    "hq": "SG",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "datalabusa",
+    "name": "Datalab USA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "hive",
+    "name": "Deploy",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "diamondfoundry",
+    "name": "Diamond Foundry",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "duetti",
+    "name": "Duetti",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "dynamiccatholic",
+    "name": "Dynamic Catholic",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ekimetrics",
+    "name": "Ekimetrics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "evr",
+    "name": "Elk Valley Resources",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "esrtreit",
+    "name": "Empire State Realty Trust",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "epwealth",
+    "name": "EP Wealth Advisors",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "futo-org",
+    "name": "FUTO",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "galatea-associates",
+    "name": "Galatea Associates",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gauntlet",
+    "name": "Gauntlet",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "genovatech",
+    "name": "Genova Technologies",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gopuff",
+    "name": "Gopuff",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "hermeus",
+    "name": "Hermeus",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "dodmg",
+    "name": "HRL Laboratories",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "humble-robotics",
+    "name": "Humble Robotics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "immuta",
+    "name": "Immuta",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ion",
+    "name": "ION Group",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "kavak",
+    "name": "Kavak",
+    "hq": "MX",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "runlaminar",
+    "name": "Laminar",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "malt",
+    "name": "Malt",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "matchgroup",
+    "name": "Match Group",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "meesho",
+    "name": "Meesho",
+    "hq": "IN",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ModernIntelligence",
+    "name": "Modern Intelligence",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "multiplylabs",
+    "name": "Multiply Labs",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mytos",
+    "name": "Mytos",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "neon",
+    "name": "Neon",
+    "hq": "BR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ninjavan",
+    "name": "Ninja Van",
+    "hq": "SG",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "nomihealth",
+    "name": "Nomi Health",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "outreach",
+    "name": "Outreach",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "palantir",
+    "name": "Palantir",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "parallelwireless",
+    "name": "Parallel Wireless",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "paytm",
+    "name": "Paytm",
+    "hq": "IN",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pivotal",
+    "name": "Pivotal",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "porter",
+    "name": "Porter",
+    "hq": "IN",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "postera",
+    "name": "PostEra",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "provectus",
+    "name": "Provectus",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "questanalytics",
+    "name": "Quest Analytics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "redhorsecorp",
+    "name": "Redhorse Corporation",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ro",
+    "name": "Ro",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "shopback-2",
+    "name": "ShopBack",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "significanceinc",
+    "name": "Significance, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "solopulseco",
+    "name": "SoloPulse",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sonatype",
+    "name": "Sonatype",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "steerbridge",
+    "name": "SteerBridge",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "stradaeducation",
+    "name": "Strada Education Foundation",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "swile",
+    "name": "Swile",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "syntax",
+    "name": "Syntax",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "tahoebio-ai",
+    "name": "Tahoe Therapeutics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "tala",
+    "name": "Tala",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "toptal",
+    "name": "Toptal",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "tri",
+    "name": "Toyota Research Institute",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "upscale-ai",
+    "name": "Upscale, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "veeva",
+    "name": "Veeva Systems",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "vestiairecollective",
+    "name": "Vestiaire Collective",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "virginiagreen",
+    "name": "Virginia Green",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "world-view-enterprises-inc.",
+    "name": "World View",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "xcimer",
+    "name": "Xcimer Energy",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "zeta",
+    "name": "Zeta",
+    "hq": "IN",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "zimperium",
+    "name": "Zimperium",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "zoox",
+    "name": "Zoox",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "zopa",
+    "name": "Zopa",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  }
+]

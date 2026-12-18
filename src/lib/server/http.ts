@@ -39,7 +39,8 @@ const inflight = new Map<string, Promise<string>>();
 
 /* ---------------- per-host concurrency ---------------- */
 
-const HOST_CONCURRENCY = 8;
+/** Max parallel requests per upstream host (ATS APIs serve many company boards from one host). */
+const HOST_CONCURRENCY = 20;
 const hostActive = new Map<string, number>();
 const hostQueue = new Map<string, (() => void)[]>();
 

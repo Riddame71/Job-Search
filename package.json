@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit --incremental false",
+    "build:geo": "tsx scripts/build-geo.ts",
+    "try-source": "tsx scripts/try-source.ts"
   },
   "dependencies": {
     "@tanstack/react-virtual": "^3.15.3",
@@ -35,5 +39,8 @@
     "tsx": "^4.23.16",
     "typescript": "^5",
     "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.9.0"
   }
 }

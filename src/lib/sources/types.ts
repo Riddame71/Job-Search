@@ -95,6 +95,9 @@ export interface AdapterContext {
   warn(message: string): void;
   env: Record<string, string | undefined>;
   now: Date;
+  /** End-user IP / user agent forwarded by the API route (some APIs require them, e.g. Careerjet). */
+  clientIp?: string | null;
+  clientUserAgent?: string | null;
 }
 
 export interface AdapterSearchResult {

@@ -1,0 +1,38 @@
+{
+ "jobPostingInfo": {
+  "id": "64913a2f5e4f104619851242e63d0000",
+  "title": "Product Manager, Integration Products",
+  "jobDescription": "<p><b>Your work days are brighter here.</b></p><p></p><p>We’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reac",
+  "location": "USA, CA, Pleasanton",
+  "postedOn": "Posted 16 Days Ago",
+  "startDate": "2026-12-02",
+  "timeType": "Full Time",
+  "jobReqId": "JR-0111507",
+  "jobPostingId": "Product-Manager--Integration-Products_JR-0111507",
+  "jobPostingSiteId": "Workday",
+  "country": {
+   "descriptor": "United States of America",
+   "id": "bc33aa3152ec42d4995f4791a106ed09"
+  },
+  "canApply": true,
+  "posted": true,
+  "includeResumeParsing": true,
+  "jobRequisitionLocation": {
+   "descriptor": "USA, CA, Pleasanton",
+   "country": {
+    "descriptor": "United States of America",
+    "id": "bc33aa3152ec42d4995f4791a106ed09",
+    "alpha2Code": "US"
+   }
+  },
+  "remoteType": "Flex",
+  "externalUrl": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Product-Manager--Integration-Products_JR-0111507",
+  "questionnaireId": "ec1d4a8375ea10003bbcdcbfb5da0000",
+  "secondaryQuestionnaireId": "0de44b7f52b0102375b02d4b22600000"
+ },
+ "hiringOrganization": {
+  "name": "Workday, Inc.",
+  "url": ""
+ },
+ "userAuthenticated": false
+}

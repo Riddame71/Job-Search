@@ -1,0 +1,1216 @@
+[
+  {
+    "slug": "adyen",
+    "name": "Adyen",
+    "hq": "NL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "affirm",
+    "name": "Affirm",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "airbnb",
+    "name": "Airbnb",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "airtable",
+    "name": "Airtable",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "algolia",
+    "name": "Algolia",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "alloy",
+    "name": "Alloy",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "andurilindustries",
+    "name": "Anduril Industries",
+    "hq": "US",
+    "verifiedAt": "2026-12-18",
+    "large": true
+  },
+  {
+    "slug": "anthropic",
+    "name": "Anthropic",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "appsflyer",
+    "name": "AppsFlyer",
+    "hq": "IL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "asana",
+    "name": "Asana",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "attentive",
+    "name": "Attentive",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "axios",
+    "name": "Axios",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "axonius",
+    "name": "Axonius",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "betterment",
+    "name": "Betterment",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bigid",
+    "name": "BigID",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "billcom",
+    "name": "BILL",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bitwarden",
+    "name": "Bitwarden",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "blend",
+    "name": "Blend",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "block",
+    "name": "Block",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "blockchain",
+    "name": "Blockchain.com",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "boxinc",
+    "name": "Box",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "braze",
+    "name": "Braze",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "brex",
+    "name": "Brex",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bridgewater89",
+    "name": "Bridgewater Associates",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "buildkite",
+    "name": "Buildkite",
+    "hq": "AU",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bungie",
+    "name": "Bungie",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "buzzfeed",
+    "name": "BuzzFeed",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cabify",
+    "name": "Cabify",
+    "hq": "ES",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "calendly",
+    "name": "Calendly",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "calm",
+    "name": "Calm",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "canonical",
+    "name": "Canonical",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "careem",
+    "name": "Careem",
+    "hq": "AE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "carta",
+    "name": "Carta",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "catonetworks",
+    "name": "Cato Networks",
+    "hq": "IL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "celonis",
+    "name": "Celonis",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "checkr",
+    "name": "Checkr",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "chime",
+    "name": "Chime",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "circleci",
+    "name": "CircleCI",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cleo",
+    "name": "Cleo",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cloudflare",
+    "name": "Cloudflare",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "coalition",
+    "name": "Coalition",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cockroachlabs",
+    "name": "Cockroach Labs",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "coinbase",
+    "name": "Coinbase",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "consensys",
+    "name": "Consensys",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "contentful",
+    "name": "Contentful",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cultureamp",
+    "name": "Culture Amp",
+    "hq": "AU",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "current",
+    "name": "Current",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "databricks",
+    "name": "Databricks",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "datadog",
+    "name": "Datadog",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "dataiku",
+    "name": "Dataiku",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "deliveroo",
+    "name": "Deliveroo",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "dialpad",
+    "name": "Dialpad",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "discord",
+    "name": "Discord",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "doximity",
+    "name": "Doximity",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "dreamgames",
+    "name": "Dream Games",
+    "hq": "TR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "dropbox",
+    "name": "Dropbox",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "druva",
+    "name": "Druva",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "drweng",
+    "name": "DRW",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "duolingo",
+    "name": "Duolingo",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ebanx",
+    "name": "EBANX",
+    "hq": "BR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "elastic",
+    "name": "Elastic",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "epicgames",
+    "name": "Epic Games",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "everlane",
+    "name": "Everlane",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "faire",
+    "name": "Faire",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "fastly",
+    "name": "Fastly",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "figma",
+    "name": "Figma",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "fireblocks",
+    "name": "Fireblocks",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "fivetran",
+    "name": "Fivetran",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "flatironhealth",
+    "name": "Flatiron Health",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "flowtraders",
+    "name": "Flow Traders",
+    "hq": "NL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "fubotv",
+    "name": "Fubo",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gemini",
+    "name": "Gemini",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gitlab",
+    "name": "GitLab",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "glossier",
+    "name": "Glossier",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gocardless",
+    "name": "GoCardless",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gongio",
+    "name": "Gong",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "grafanalabs",
+    "name": "Grafana Labs",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "groww",
+    "name": "Groww",
+    "hq": "IN",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "guild",
+    "name": "Guild",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gusto",
+    "name": "Gusto",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "hellofresh",
+    "name": "HelloFresh",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "imc",
+    "name": "IMC Trading",
+    "hq": "NL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "inmobi",
+    "name": "InMobi",
+    "hq": "IN",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "insider",
+    "name": "Insider",
+    "hq": "SG",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "instacart",
+    "name": "Instacart",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "intercom",
+    "name": "Intercom",
+    "hq": "IE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "janestreet",
+    "name": "Jane Street",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "jfrog",
+    "name": "JFrog",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "jumptrading",
+    "name": "Jump Trading",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "justworks",
+    "name": "Justworks",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "klaviyo",
+    "name": "Klaviyo",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "komodohealth",
+    "name": "Komodo Health",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "lattice",
+    "name": "Lattice",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "launchdarkly",
+    "name": "LaunchDarkly",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "lokalise",
+    "name": "Lokalise",
+    "hq": "EE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "lucidmotors",
+    "name": "Lucid Motors",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "lucidsoftware",
+    "name": "Lucid Software",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "luno",
+    "name": "Luno",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "lyft",
+    "name": "Lyft",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mavenclinic",
+    "name": "Maven Clinic",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mercury",
+    "name": "Mercury",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mirakl",
+    "name": "Mirakl",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "realtimeboardglobal",
+    "name": "Miro",
+    "hq": "NL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mixpanel",
+    "name": "Mixpanel",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mongodb",
+    "name": "MongoDB",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "moniepoint",
+    "name": "Moniepoint",
+    "hq": "NG",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "monzo",
+    "name": "Monzo",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mozilla",
+    "name": "Mozilla",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "n26",
+    "name": "N26",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "netlify",
+    "name": "Netlify",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "netskope",
+    "name": "Netskope",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "newrelic",
+    "name": "New Relic",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "nextdoor",
+    "name": "Nextdoor",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "nuro",
+    "name": "Nuro",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "observeai",
+    "name": "Observe.AI",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "okta",
+    "name": "Okta",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "omadahealth",
+    "name": "Omada Health",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "onetrust",
+    "name": "OneTrust",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "oportun",
+    "name": "Oportun",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "orcasecurity",
+    "name": "Orca Security",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "oscar",
+    "name": "Oscar Health",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "oura",
+    "name": "Oura",
+    "hq": "FI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pagaya",
+    "name": "Pagaya",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pagerduty",
+    "name": "PagerDuty",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "palmetto",
+    "name": "Palmetto",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "payoneer",
+    "name": "Payoneer",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "peak",
+    "name": "Peak Games",
+    "hq": "TR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "peloton",
+    "name": "Peloton",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pendo",
+    "name": "Pendo",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pinterest",
+    "name": "Pinterest",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "planetscale",
+    "name": "PlanetScale",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "point72",
+    "name": "Point72",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "proton",
+    "name": "Proton",
+    "hq": "CH",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "purestorage",
+    "name": "Pure Storage",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "qualtrics",
+    "name": "Qualtrics",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "quintoandar",
+    "name": "QuintoAndar",
+    "hq": "BR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "raisin",
+    "name": "Raisin",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "reddit",
+    "name": "Reddit",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "redwoodmaterials",
+    "name": "Redwood Materials",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "riotgames",
+    "name": "Riot Games",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ripple",
+    "name": "Ripple",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "riskified",
+    "name": "Riskified",
+    "hq": "IL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "robinhood",
+    "name": "Robinhood",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "roblox",
+    "name": "Roblox",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "roku",
+    "name": "Roku",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "roofstock",
+    "name": "Roofstock",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "rubrik",
+    "name": "Rubrik",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "salesloft",
+    "name": "Salesloft",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "samsara",
+    "name": "Samsara",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "scaleai",
+    "name": "Scale AI",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "scandit",
+    "name": "Scandit",
+    "hq": "CH",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "scopely",
+    "name": "Scopely",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "similarweb",
+    "name": "Similarweb",
+    "hq": "IL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "smartsheet",
+    "name": "Smartsheet",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sofi",
+    "name": "SoFi",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "solarisbank",
+    "name": "Solaris",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "spacex",
+    "name": "SpaceX",
+    "hq": "US",
+    "verifiedAt": "2026-12-18",
+    "large": true
+  },
+  {
+    "slug": "sproutsocial",
+    "name": "Sprout Social",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "squarespace",
+    "name": "Squarespace",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "starburst",
+    "name": "Starburst",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "stockx",
+    "name": "StockX",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "stone",
+    "name": "Stone",
+    "hq": "BR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "stripe",
+    "name": "Stripe",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sumup",
+    "name": "SumUp",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "swordhealth",
+    "name": "Sword Health",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "taboola",
+    "name": "Taboola",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "talkspace",
+    "name": "Talkspace",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "tamara",
+    "name": "Tamara",
+    "hq": "SA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "tanium",
+    "name": "Tanium",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "tide",
+    "name": "Tide",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "toast",
+    "name": "Toast",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "tripadvisor",
+    "name": "Tripadvisor",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "trustpilot",
+    "name": "Trustpilot",
+    "hq": "DK",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "twilio",
+    "name": "Twilio",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "twitch",
+    "name": "Twitch",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "typeform",
+    "name": "Typeform",
+    "hq": "ES",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "upstart",
+    "name": "Upstart",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "vercel",
+    "name": "Vercel",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "veriff",
+    "name": "Veriff",
+    "hq": "EE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "verkada",
+    "name": "Verkada",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "via",
+    "name": "Via",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "virtu",
+    "name": "Virtu Financial",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "voxmedia",
+    "name": "Vox Media",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "vtex",
+    "name": "VTEX",
+    "hq": "BR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "wallapop",
+    "name": "Wallapop",
+    "hq": "ES",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "watershed",
+    "name": "Watershed",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "waymo",
+    "name": "Waymo",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gympass",
+    "name": "Wellhub (Gympass)",
+    "hq": "BR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "wikimedia",
+    "name": "Wikimedia Foundation",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "wildlifestudios",
+    "name": "Wildlife Studios",
+    "hq": "BR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "wise",
+    "name": "Wise",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "wizinc",
+    "name": "Wiz",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "wolt",
+    "name": "Wolt",
+    "hq": "FI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "wrike",
+    "name": "Wrike",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "xendit",
+    "name": "Xendit",
+    "hq": "ID",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "yext",
+    "name": "Yext",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "yotpo",
+    "name": "Yotpo",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "yugabyte",
+    "name": "Yugabyte",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "flyzipline",
+    "name": "Zipline",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "zocdoc",
+    "name": "Zocdoc",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "zscaler",
+    "name": "Zscaler",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "zuora",
+    "name": "Zuora",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  }
+]

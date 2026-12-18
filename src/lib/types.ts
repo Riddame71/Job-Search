@@ -213,7 +213,10 @@ export interface Job {
   /** true = posting is in English / English working language; null = unknown. */
   englishSpeaking: boolean | null;
 
-  /** Sanitized HTML (safe to render). null when only plain text exists. */
+  /**
+   * Sanitized HTML (safe to render). Plain-text descriptions are converted to
+   * escaped paragraphs/lists by the normalizer; null only when there is no description.
+   */
   descriptionHtml: string | null;
   /** Plain text used for searching and analysis. */
   descriptionText: string;
@@ -450,6 +453,8 @@ export interface SourceSearchParams {
   workplace: RemoteType[];
   /** Rolling window in days; null = any date. */
   maxAgeDays: number | null;
+  /** Only postings older than this many days (the 'Older than 14 days' option); null/absent = no lower bound. */
+  minAgeDays?: number | null;
   /** 1-based page for paginated sources. */
   page: number;
   /** Max jobs this source should return. */

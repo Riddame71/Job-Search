@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:tt="https://teamtailor.com/locations">
+  <channel>
+    <title>Teamtailor</title>
+    <description>Current job openings</description>
+    <link>https://career.teamtailor.com/jobs</link>
+    <item>
+      <title>Customer Support Agent - Finnish/English Speaking</title>
+      <description>&lt;p&gt;trimmed&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 09:13:51 +0100</pubDate>
+      <link>https://career.teamtailor.com/jobs/8909399-customer-support-agent-finnish-english-speaking</link>
+      <remoteStatus>hybrid</remoteStatus>
+      <guid>87bf4458-c896-4582-b7bd-ebcd2bb5cbcd</guid>
+      <tt:locations>
+        <tt:location>
+          <tt:name>Helsinki</tt:name>
+          <tt:address>Kalevankatu 9</tt:address>
+          <tt:zip>00100</tt:zip>
+          <tt:city>Helsinki</tt:city>
+          <tt:country>Finland</tt:country>
+        </tt:location>
+      </tt:locations>
+      <tt:department>Customer Support</tt:department>
+      <tt:role>Customer Support Agent</tt:role>
+      <tt:division/>
+    </item>
+    <item>
+      <title>Sales Development Representative - North America</title>
+      <description>&lt;p&gt;trimmed&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 22:43:09 +0100</pubDate>
+      <link>https://career.teamtailor.com/jobs/8845258-sales-development-representative-north-america</link>
+      <remoteStatus>hybrid</remoteStatus>
+      <guid>6c05907f-9f6e-41ee-a0a3-4083ed2cc38d</guid>
+      <tt:locations>
+        <tt:location>
+          <tt:name>Chicago</tt:name>
+          <tt:address>125 S Clark St</tt:address>
+          <tt:zip>60603</tt:zip>
+          <tt:city>Chicago</tt:city>
+          <tt:country>United States</tt:country>
+        </tt:location>
+      </tt:locations>
+      <tt:department>Sales</tt:department>
+      <tt:role>Sales Development Representative</tt:role>
+      <tt:division/>
+    </item>
+  </channel>
+</rss>

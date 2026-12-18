@@ -11,7 +11,12 @@ export const maxDuration = 60;
 export async function GET(req: Request, ctx: { params: Promise<{ source: string }> }) {
   const { source } = await ctx.params;
   const params = parseSearchParams(new URL(req.url).searchParams.get('q'));
-  const result = await runSourceSearch(source, params, req.signal);
+  const fwd = req.headers.get('x-forwarded-for');
+  const client = {
+    ip: (fwd ? fwd.split(',')[0].trim() : req.headers.get('x-real-ip')) || null,
+    userAgent: req.headers.get('user-agent'),
+  };
+  const result = await runSourceSearch(source, params, req.signal, client);
   const ttl = getAdapter(source)?.def.cacheTtlSeconds ?? 0;
   const cacheable = result.status === 'ok' && ttl > 0;
   return Response.json(result, {

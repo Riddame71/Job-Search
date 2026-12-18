@@ -1,0 +1,1315 @@
+[
+  {
+    "slug": "abridge",
+    "name": "Abridge",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "agentdynamics",
+    "name": "AgentDynamics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "airbyte",
+    "name": "Airbyte",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "airwallex",
+    "name": "Airwallex",
+    "hq": "AU",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "alan",
+    "name": "Alan",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "alchemy",
+    "name": "Alchemy",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "amplitude",
+    "name": "Amplitude",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ande",
+    "name": "Ande",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "angi",
+    "name": "Angi",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "anrok",
+    "name": "Anrok",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "anysignal",
+    "name": "AnySignal",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "apex-technology-inc",
+    "name": "Apex Technology, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "apollo",
+    "name": "Apollo.io",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "applied",
+    "name": "Applied Intuition",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "airspace-intelligence.com",
+    "name": "ASI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "astro-mechanica",
+    "name": "Astro Mechanica",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "atalanta",
+    "name": "Atalanta",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "atlan",
+    "name": "Atlan",
+    "hq": "IN",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "attio",
+    "name": "Attio",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "aurelian",
+    "name": "Aurelian",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "aurora-operations-inc",
+    "name": "Aurora",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "austinsensing",
+    "name": "Austin Sensing Company",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "backbone",
+    "name": "Backbone",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bagsfm",
+    "name": "Bags",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "base-power",
+    "name": "Base Power Company",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "basecamp-research",
+    "name": "Basecamp Research",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "baseten",
+    "name": "Baseten",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "basis-research",
+    "name": "Basis Research Institute",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bayesianhealth",
+    "name": "Bayesian Health, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "beamery",
+    "name": "Beamery",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bedrock-robotics",
+    "name": "Bedrock Robotics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "benchling",
+    "name": "Benchling",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "black-forest-labs",
+    "name": "Black Forest Labs",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "Blacksmith",
+    "name": "Blacksmith",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bridger",
+    "name": "Bridger",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "build-ai",
+    "name": "Build AI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cerebras",
+    "name": "Cerebras",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "chalk",
+    "name": "Chalk",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "character",
+    "name": "Character.AI",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "clerk",
+    "name": "Clerk",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "clickhouse",
+    "name": "ClickHouse",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cobot",
+    "name": "Cobot",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cocodelivery",
+    "name": "Coco",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "coderabbit",
+    "name": "CodeRabbit",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cognition",
+    "name": "Cognition",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cohere",
+    "name": "Cohere",
+    "hq": "CA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "column",
+    "name": "Column",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "conductorai",
+    "name": "ConductorAI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "contoro",
+    "name": "Contoro Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cowboyspace",
+    "name": "Cowboy Space Corp.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "crusoe",
+    "name": "Crusoe",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cylake-inc",
+    "name": "Cylake, Inc",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cyvl",
+    "name": "Cyvl",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "decagon",
+    "name": "Decagon",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "deepl",
+    "name": "DeepL",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "dust",
+    "name": "Dust",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "e2b",
+    "name": "E2B",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "enpal",
+    "name": "Enpal",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "etched",
+    "name": "Etched",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "exa",
+    "name": "Exa",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "factory",
+    "name": "Factory",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "faculty",
+    "name": "Faculty",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "faros-ai",
+    "name": "Faros",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "fellowai",
+    "name": "Fellow Insights Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "finni-health",
+    "name": "Finni Health",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "first-resonance",
+    "name": "First Resonance",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gamma",
+    "name": "Gamma",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gecko-robotics",
+    "name": "Gecko Robotics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "georgian",
+    "name": "Georgian Partners Growth",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "goaly",
+    "name": "Goaly",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "graymatter-robotics",
+    "name": "GrayMatter Robotics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "hadrian-automation",
+    "name": "Hadrian Automation",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "handshake",
+    "name": "Handshake",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "harvey",
+    "name": "Harvey",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "helsing",
+    "name": "Helsing",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "heron-power",
+    "name": "Heron Power",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "hex",
+    "name": "Hex",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "horizon3ai",
+    "name": "Horizon3",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "hud",
+    "name": "HUD",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "humanoid",
+    "name": "Humanoid",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "hypercubic",
+    "name": "Hypercubic",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "hyphenate",
+    "name": "Hyphenate",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "icon",
+    "name": "Icon",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ideogram",
+    "name": "Ideogram",
+    "hq": "CA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "illumio",
+    "name": "Illumio",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "incident",
+    "name": "incident.io",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "inductive-automation-llc",
+    "name": "Inductive Automation LLC",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "infisical",
+    "name": "Infisical",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "inngest",
+    "name": "Inngest",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "integrate",
+    "name": "Integrate",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "jampack-ai",
+    "name": "Jampack AI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "julius",
+    "name": "Julius AI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "juro",
+    "name": "Juro",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "kalshi",
+    "name": "Kalshi",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "kaluza",
+    "name": "Kaluza",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "keyrock",
+    "name": "Keyrock",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "kira",
+    "name": "Kira",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "koahlabs",
+    "name": "Koah",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "Kognitos",
+    "name": "Kognitos",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "koho",
+    "name": "KOHO",
+    "hq": "CA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "kraken.com",
+    "name": "Kraken",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "lambda",
+    "name": "Lambda",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "langchain",
+    "name": "LangChain",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "langdock",
+    "name": "Langdock",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "linear",
+    "name": "Linear",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "llamaindex",
+    "name": "LlamaIndex",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "lovable",
+    "name": "Lovable",
+    "hq": "SE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "machinacognita",
+    "name": "Machina Cognita Technologies",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "madhive",
+    "name": "Madhive",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "magic",
+    "name": "Magic",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "meow",
+    "name": "Meow",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "metalenz",
+    "name": "Metalenz",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "metamorphic",
+    "name": "Metamorphic",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "method",
+    "name": "Method Financial",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "middesk",
+    "name": "Middesk",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mintlify",
+    "name": "Mintlify",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "modal",
+    "name": "Modal",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mossrobotics",
+    "name": "moss robotics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "multiverse",
+    "name": "Multiverse",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mutiny",
+    "name": "Mutiny",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "n1",
+    "name": "N1",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "nabla",
+    "name": "Nabla",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "neon",
+    "name": "Neon",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "netholabs",
+    "name": "Netholabs",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "netic",
+    "name": "Netic",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "nexus-cognitive",
+    "name": "Nexus One",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "niantic-spatial",
+    "name": "Niantic Spatial",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "nooks",
+    "name": "Nooks",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "northwoodspace",
+    "name": "Northwood Space",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "notable",
+    "name": "Notable",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "notion",
+    "name": "Notion",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "nubank",
+    "name": "Nubank",
+    "hq": "BR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "old-mission-capital",
+    "name": "Old Mission",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "openai",
+    "name": "OpenAI",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "oyster",
+    "name": "Oyster HR",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "paddle",
+    "name": "Paddle",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "paradigm",
+    "name": "Paradigm",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "parallel",
+    "name": "Parallel Web Systems",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "parasail",
+    "name": "Parasail",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "parloa",
+    "name": "Parloa",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "parspec",
+    "name": "Parspec",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pennylane",
+    "name": "Pennylane",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "persona",
+    "name": "Persona",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "phantom",
+    "name": "Phantom",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "philolabs",
+    "name": "Philo Labs",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "phoebe-work",
+    "name": "Phoebe",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "photoroom",
+    "name": "Photoroom",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pika",
+    "name": "Pika",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pinecone",
+    "name": "Pinecone",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "plaid",
+    "name": "Plaid",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "plain",
+    "name": "Plain",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pleo",
+    "name": "Pleo",
+    "hq": "DK",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "polymarket",
+    "name": "Polymarket",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "poolside",
+    "name": "Poolside",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "posthog",
+    "name": "PostHog",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "Preference-Model",
+    "name": "Preference Model",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "primer",
+    "name": "Primer",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pylon",
+    "name": "Pylon",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pylon-labs",
+    "name": "Pylon",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "qonto",
+    "name": "Qonto",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "quantexa",
+    "name": "Quantexa",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "qumulo",
+    "name": "Qumulo",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "quora",
+    "name": "Quora",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "railway",
+    "name": "Railway",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ramp",
+    "name": "Ramp",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "range",
+    "name": "Range",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "reflect-orbital",
+    "name": "Reflect Orbital",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "regent",
+    "name": "REGENT",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "reliable-robotics",
+    "name": "Reliable Robotics Corporation",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "relling",
+    "name": "Relling",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "remarcable-inc",
+    "name": "Remarcable, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "render",
+    "name": "Render",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "replit",
+    "name": "Replit",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "rescale",
+    "name": "Rescale",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "resend",
+    "name": "Resend",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "resurgent-industries",
+    "name": "Resurgent Industries",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "rho",
+    "name": "Rho",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "rhoda-ai",
+    "name": "Rhoda AI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "rilla",
+    "name": "Rilla",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "rivet",
+    "name": "Rivet Industries",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "rivianvw.tech",
+    "name": "Rivian and Volkswagen Group Technologies",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "runway",
+    "name": "Runway",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sardine",
+    "name": "Sardine",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "saronic",
+    "name": "Saronic",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sarvam",
+    "name": "Sarvam AI",
+    "hq": "IN",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "scout-ai",
+    "name": "Scout AI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "secureframe",
+    "name": "Secureframe",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "semgrep",
+    "name": "Semgrep",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "shield",
+    "name": "Shield",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sierra",
+    "name": "Sierra",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "silnahealth.com",
+    "name": "Silna Health",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "skydio",
+    "name": "Skydio",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "snowflake",
+    "name": "Snowflake",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "socure",
+    "name": "Socure",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "Solace",
+    "name": "Solace",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "speak",
+    "name": "Speak",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "spruceid",
+    "name": "Spruce Systems, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "standinsurance",
+    "name": "Stand Insurance",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "starbridge",
+    "name": "Starbridge",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "starfish-space-inc",
+    "name": "Starfish Space Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "steel",
+    "name": "Steel",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "stradahq",
+    "name": "Strada",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "subtotal",
+    "name": "Subtotal",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sunday",
+    "name": "Sunday Robotics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "suno",
+    "name": "Suno",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "supabase",
+    "name": "Supabase",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "swarmaero",
+    "name": "Swarm Aero",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sygaldry-technologies",
+    "name": "Sygaldry Technologies",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "Talos-Trading",
+    "name": "Talos",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "telus-digital",
+    "name": "TELUS Digital",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "temporal",
+    "name": "Temporal",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "terranova",
+    "name": "Terranova",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "teza-technologies",
+    "name": "Teza Technologies",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "american-housing",
+    "name": "The American Housing Corporation",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "designrulesco",
+    "name": "The Design Rules Company",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "the-exploration-company",
+    "name": "The Exploration Company",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "tracelabs",
+    "name": "Trace",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "tractable",
+    "name": "Tractable",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "trainline",
+    "name": "Trainline",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "uniswap",
+    "name": "Uniswap Labs",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "unit",
+    "name": "Unit",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "valinor",
+    "name": "Valinor Enterprises, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "vanta",
+    "name": "Vanta",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "vital-lyfe",
+    "name": "Vital Lyfe",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "warp",
+    "name": "Warp",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "watershed",
+    "name": "Watershed",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "wayve",
+    "name": "Wayve",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "wealthsimple",
+    "name": "Wealthsimple",
+    "hq": "CA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "webai",
+    "name": "webAI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "winklevosscapital",
+    "name": "Winklevoss Capital Management",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "workos",
+    "name": "WorkOS",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "writer",
+    "name": "Writer",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "xterra ai",
+    "name": "Xterra AI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "zapier",
+    "name": "Zapier",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "zego",
+    "name": "Zego",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "zilch",
+    "name": "Zilch",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  }
+]

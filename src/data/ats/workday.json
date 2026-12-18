@@ -1,0 +1,404 @@
+[
+  {
+    "slug": "3m|wd1|Search",
+    "name": "3M",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "accenture|wd103|AccentureCareers",
+    "name": "Accenture",
+    "hq": "IE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "adobe|wd5|external_experienced",
+    "name": "Adobe",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "amgen|wd1|Careers",
+    "name": "Amgen",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "analogdevices|wd1|External",
+    "name": "Analog Devices",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "amat|wd1|External",
+    "name": "Applied Materials",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "astrazeneca|wd3|Careers",
+    "name": "AstraZeneca",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "autodesk|wd1|Ext",
+    "name": "Autodesk",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "barclays|wd3|External_Career_Site_Barclays",
+    "name": "Barclays",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "baxter|wd1|baxter",
+    "name": "Baxter",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "blackrock|wd1|BlackRock_Professional",
+    "name": "BlackRock",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bmo|wd3|External",
+    "name": "BMO",
+    "hq": "CA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "boeing|wd1|EXTERNAL_CAREERS",
+    "name": "Boeing",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "broadcom|wd1|External_Career",
+    "name": "Broadcom",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "capitalone|wd12|Capital_One",
+    "name": "Capital One",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cardinalhealth|wd1|EXT",
+    "name": "Cardinal Health",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "chevron|wd5|jobs",
+    "name": "Chevron",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "citi|wd5|2",
+    "name": "Citi",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "crowdstrike|wd5|crowdstrikecareers",
+    "name": "CrowdStrike",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "cvshealth|wd1|cvs_health_careers",
+    "name": "CVS Health",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "dbs|wd3|DBS_Careers",
+    "name": "DBS Bank",
+    "hq": "SG",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "db|wd3|DBWebsite",
+    "name": "Deutsche Bank",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "disney|wd5|disneycareer",
+    "name": "Disney",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "elevancehealth|wd1|ANT",
+    "name": "Elevance Health",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "equinix|wd1|External",
+    "name": "Equinix",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "fedex|wd1|FXE-LAC_External_Career_Site",
+    "name": "FedEx",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gevernova|wd5|Vernova_ExternalSite",
+    "name": "GE Vernova",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gilead|wd1|gileadcareers",
+    "name": "Gilead Sciences",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "gsk|wd5|GSKCareers",
+    "name": "GSK",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "hp|wd5|ExternalCareerSite",
+    "name": "HP",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "humana|wd5|Humana_External_Career_Site",
+    "name": "Humana",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "intel|wd1|External",
+    "name": "Intel",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "kla|wd1|Search",
+    "name": "KLA",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "manulife|wd3|MFCJH_Jobs",
+    "name": "Manulife",
+    "hq": "CA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "mastercard|wd1|CorporateCareers",
+    "name": "Mastercard",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "medtronic|wd1|MedtronicCareers",
+    "name": "Medtronic",
+    "hq": "IE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "micron|wd1|External",
+    "name": "Micron",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "motorolasolutions|wd5|Careers",
+    "name": "Motorola Solutions",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "msd|wd5|SearchJobs",
+    "name": "MSD",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "nab|wd3|NAB_Careers",
+    "name": "NAB",
+    "hq": "AU",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "nike|wd1|nke",
+    "name": "Nike",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "novartis|wd3|Novartis_Careers",
+    "name": "Novartis",
+    "hq": "CH",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "nvidia|wd5|NVIDIAExternalCareerSite",
+    "name": "NVIDIA",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "paypal|wd1|jobs",
+    "name": "PayPal",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pfizer|wd1|PfizerCareers",
+    "name": "Pfizer",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "philips|wd3|jobs-and-careers",
+    "name": "Philips",
+    "hq": "NL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pnc|wd5|External",
+    "name": "PNC",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pwc|wd3|Global_Experienced_Careers",
+    "name": "PwC",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "rbc|wd3|RBCGLOBAL1",
+    "name": "RBC",
+    "hq": "CA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "riotinto|wd3|RioTinto_Careers",
+    "name": "Rio Tinto",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "rockwellautomation|wd1|External_Rockwell_Automation",
+    "name": "Rockwell Automation",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "salesforce|wd12|External_Career_Site",
+    "name": "Salesforce",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sanofi|wd3|SanofiCareers",
+    "name": "Sanofi",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "shell|wd3|ShellCareers",
+    "name": "Shell",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sonyglobal|wd1|SonyGlobalCareers",
+    "name": "Sony",
+    "hq": "JP",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "statestreet|wd1|Global",
+    "name": "State Street",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "stryker|wd1|StrykerCareers",
+    "name": "Stryker",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sunlife|wd3|Experienced-Jobs",
+    "name": "Sun Life",
+    "hq": "CA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "target|wd5|targetcareers",
+    "name": "Target",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "td|wd3|TD_Bank_Careers",
+    "name": "TD Bank",
+    "hq": "CA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "telstra|wd3|Telstra_Careers",
+    "name": "Telstra",
+    "hq": "AU",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "thermofisher|wd5|ThermoFisherCareers",
+    "name": "Thermo Fisher Scientific",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "thomsonreuters|wd5|External_Career_Site",
+    "name": "Thomson Reuters",
+    "hq": "CA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "usbank|wd1|US_Bank_Careers",
+    "name": "U.S. Bank",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "unilever|wd3|Unilever_Experienced_Professionals",
+    "name": "Unilever",
+    "hq": "GB",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "warnerbros|wd5|global",
+    "name": "Warner Bros. Discovery",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "workday|wd5|Workday",
+    "name": "Workday",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  }
+]

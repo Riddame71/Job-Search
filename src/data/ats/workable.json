@@ -1,0 +1,985 @@
+[
+  {
+    "slug": "631338",
+    "name": "3E",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ace-it-careers-1",
+    "name": "Ace IT Careers",
+    "verifiedAt": "2026-12-18",
+    "agency": true
+  },
+  {
+    "slug": "272926",
+    "name": "Activate Interactive Pte Ltd",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "575943",
+    "name": "Aegeo Spas",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "647128",
+    "name": "AI Acquisition",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "ajaia",
+    "name": "AJAIA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "366889",
+    "name": "Alexander Dennis",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "631048",
+    "name": "AltaLink",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "636934",
+    "name": "ALUMIL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "anatomage",
+    "name": "Anatomage, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "586656",
+    "name": "Angkas",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "706978",
+    "name": "Anglo-Eastern Ship Management",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "711564",
+    "name": "AppGate Cybersecurity, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "623984",
+    "name": "Aretum",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "arondite",
+    "name": "Arondite",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "240465",
+    "name": "Arpu Telecommunication Services",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "624619",
+    "name": "Assurity Trusted Solutions",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "726809",
+    "name": "Atheer ACT",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "avalore",
+    "name": "Avalore, LLC",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bask-health-1",
+    "name": "Bask Health",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "742531",
+    "name": "BETBY",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "612443",
+    "name": "BlackStone eIT",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "573718",
+    "name": "Blew & Associates, P.A.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "blueground",
+    "name": "Blueground",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "733253",
+    "name": "Botsync",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "686088",
+    "name": "Bush & Bush Law Group",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "707426",
+    "name": "Carazo Enterprise SL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "596464",
+    "name": "CCDS",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "698548",
+    "name": "CEL - Critical Power",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "701296",
+    "name": "Clearsite Industrial Services",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "519133",
+    "name": "Client Accelerators",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "620198",
+    "name": "Colibrix One",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "187015",
+    "name": "Costa Navarino",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "454850",
+    "name": "CoverGo",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "496284",
+    "name": "Creative Chaos",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "credence",
+    "name": "Credence",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "655460",
+    "name": "CreditorWatch",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "8664",
+    "name": "Cresilon, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "702099",
+    "name": "Crystalia Glass",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "732683",
+    "name": "Cyber Security Agency of Singapore (CSA)",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "datavisor-jobs",
+    "name": "DataVisor",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "578377",
+    "name": "Deblock",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "610263",
+    "name": "Deployteq",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "731805",
+    "name": "Designer Group",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "667805",
+    "name": "Destinus",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "253105",
+    "name": "DOF",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "445265",
+    "name": "Dubizzle MENA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "706128",
+    "name": "Durham Community Health Centre",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "727303",
+    "name": "EatClub",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "getellipsis",
+    "name": "Ellipsis Marketing LTD",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "620528",
+    "name": "Emirates Investment Authority",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "92373",
+    "name": "EMW, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "625309",
+    "name": "EnerMech",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "634560",
+    "name": "Envirogen",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "epignosis",
+    "name": "Epignosis",
+    "hq": "GR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "eqltech",
+    "name": "EQL Tech",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "5048",
+    "name": "EUROPEAN DYNAMICS",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "699680",
+    "name": "Excelya",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "falcomm",
+    "name": "Falcomm",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "fssi",
+    "name": "Financial Statement Services, Inc",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "flexcompute",
+    "name": "Flexcompute Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "676304",
+    "name": "FP Markets",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "frazer-nash-15",
+    "name": "Frazer Nash",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "376407",
+    "name": "Garmin Cluj",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "733236",
+    "name": "Genesis Analytics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "geoprobe",
+    "name": "Geoprobe Systems®",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "703329",
+    "name": "GoMining",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "723481",
+    "name": "GoTyme PH (Philippines)",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "683633",
+    "name": "Gruppo Orsero",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "465527",
+    "name": "GXA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "353318",
+    "name": "Hadley Designs",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "712036",
+    "name": "HanmiGlobal Saudi",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "684923",
+    "name": "HelloGov AI",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "667787",
+    "name": "HERO Software GmbH",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "548089",
+    "name": "Hilo By Aktiia",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "hirehawk",
+    "name": "HireHawk",
+    "verifiedAt": "2026-12-18",
+    "agency": true
+  },
+  {
+    "slug": "huggingface",
+    "name": "Hugging Face",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "627067",
+    "name": "Hyde Park Developments",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "infleqtion",
+    "name": "Infleqtion",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "590633",
+    "name": "Interpath Advisory",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "662457",
+    "name": "Intertek",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "554738",
+    "name": "Intetics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "723200",
+    "name": "Intrepid Asia",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "510488",
+    "name": "Intuition Machines, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "723140",
+    "name": "iSupport Worldwide",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "javelin-global-commodities",
+    "name": "Javelin Global Commodities",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "461309",
+    "name": "JazzWorld",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "730043",
+    "name": "Jolera",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "308212",
+    "name": "Journey Beyond",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "kahoot",
+    "name": "Kahoot!",
+    "hq": "NO",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "649095",
+    "name": "Kaizen Asset Management Services",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "239938",
+    "name": "Keywords Studios",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "584933",
+    "name": "Kiewit Mexico",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "729216",
+    "name": "Kinisla",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "604648",
+    "name": "LaBella Associates",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "737980",
+    "name": "Lanes Group",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "10035",
+    "name": "LawnStarter",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "618578",
+    "name": "Libertex Europe",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "484039",
+    "name": "Liberty Mutual Canada",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "587841",
+    "name": "Logifuture",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "515079",
+    "name": "MarBella Collection",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "717129",
+    "name": "Matar Al Baqmi Holding Company",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "76493",
+    "name": "Mathspace",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "724483",
+    "name": "Matific",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "464233",
+    "name": "Milani Cosmetics",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "617860",
+    "name": "Minerva Defence",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "732685",
+    "name": "Ministry of Digital Development and Information (MDDI)",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "monarch-quantum",
+    "name": "Monarch Quantum",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "661829",
+    "name": "moomoo",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "680779",
+    "name": "MSL Engineering",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "multimediallc",
+    "name": "Multi Media LLC",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "652604",
+    "name": "Mythwright",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "600102",
+    "name": "NIKI Digital Engineering",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "724125",
+    "name": "Nixtla",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "node",
+    "name": "Node.Digital",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "novibet",
+    "name": "Novibet",
+    "hq": "GR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "378737",
+    "name": "Nuvei",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "oceancomm",
+    "name": "OceanComm, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "427937",
+    "name": "Omilia",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "22066",
+    "name": "Optasia",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "726981",
+    "name": "Orascom Development Egypt",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "orfium",
+    "name": "ORFIUM",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "595347",
+    "name": "Oversee",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "pacific-defense",
+    "name": "Pacific Defense",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "622549",
+    "name": "Pavago",
+    "verifiedAt": "2026-12-18",
+    "agency": true
+  },
+  {
+    "slug": "641826",
+    "name": "payabl.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "564195",
+    "name": "Pepperstone",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "persado",
+    "name": "Persado",
+    "hq": "US",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "persimmons-ai",
+    "name": "Persimmons",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "720524",
+    "name": "PMK International Consult LLC",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "746890",
+    "name": "Poet Technologies",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "389465",
+    "name": "Prime",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "135873",
+    "name": "ProgressSoft",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "prolucid-technologies",
+    "name": "Prolucid Technologies",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "621396",
+    "name": "Prosci",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "prosync",
+    "name": "Prosync",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "663803",
+    "name": "Qiddiya Investment Company",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "527387",
+    "name": "Quandela",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "583340",
+    "name": "RateHawk",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "raveaerospace",
+    "name": "RAVE Aerospace LLC",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "raydar",
+    "name": "Raydar",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "593015",
+    "name": "Rayzone Group",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "656406",
+    "name": "REAL DEV INC",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "99507",
+    "name": "REEDS Jewelers",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "538378",
+    "name": "Regatta",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "732194",
+    "name": "Risco Group",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "rockstar-3",
+    "name": "Rockstar",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "rokt",
+    "name": "Rokt",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "742981",
+    "name": "Rotana Hotels",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "655051",
+    "name": "Runware",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "562664",
+    "name": "SAP Fioneer",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "scout-clean-energy",
+    "name": "Scout Clean Energy",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "335117",
+    "name": "Searoutes",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "592252",
+    "name": "Sécheron Hasler Group",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "serko-ltd",
+    "name": "Serko Ltd",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sigmadefense",
+    "name": "Sigma Defense",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "706966",
+    "name": "Simply TV",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "skroutz",
+    "name": "Skroutz",
+    "hq": "GR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "528264",
+    "name": "Sleek",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "599313",
+    "name": "Solplanet",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "sophinea",
+    "name": "Sophinea",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "spotawheel",
+    "name": "Spotawheel",
+    "hq": "GR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "193690",
+    "name": "Stack Builders",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "stitch-consulting-services-inc",
+    "name": "Stitch Consulting Services, Inc.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "stoiximan",
+    "name": "Stoiximan",
+    "hq": "GR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "577862",
+    "name": "Storyteq",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "652241",
+    "name": "Stranger Soccer",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "stride-health-1",
+    "name": "Stride Health",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "105485",
+    "name": "SupportYourApp",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "tamatem",
+    "name": "Tamatem Games",
+    "hq": "JO",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "690311",
+    "name": "Tatu City",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "626603",
+    "name": "Teleport",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "621229",
+    "name": "The Investigo Group",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "thorlabs",
+    "name": "Thorlabs",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "724525",
+    "name": "Thrive",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "634779",
+    "name": "Titanom Group",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "609026",
+    "name": "TMGM",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "575973",
+    "name": "Tomax Think Academy",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "trexquant",
+    "name": "Trexquant Investment",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "492828",
+    "name": "Uni Systems",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "363118",
+    "name": "Unit8 SA",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "unitedplacementgroup",
+    "name": "United Placement Group",
+    "verifiedAt": "2026-12-18",
+    "agency": true
+  },
+  {
+    "slug": "upstream",
+    "name": "Upstream",
+    "hq": "GR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "611715",
+    "name": "Utopia",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "749012",
+    "name": "Vaes Consultancy",
+    "verifiedAt": "2026-12-18",
+    "agency": true
+  },
+  {
+    "slug": "validus-risk-management",
+    "name": "Validus Risk Management",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "640274",
+    "name": "Valsoft Corporation",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "495749",
+    "name": "Winthrop Technologies",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "xm-start",
+    "name": "XMSTART",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "147352",
+    "name": "Xtremax Pte. Ltd.",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "696540",
+    "name": "YouTrip",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "591144",
+    "name": "ZainTECH",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "zyte",
+    "name": "Zyte",
+    "hq": "IE",
+    "verifiedAt": "2026-12-18"
+  }
+]

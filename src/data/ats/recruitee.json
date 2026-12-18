@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "adjust",
+    "name": "Adjust",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "bunq",
+    "name": "bunq",
+    "hq": "NL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "channable",
+    "name": "Channable",
+    "hq": "NL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "fastned",
+    "name": "Fastned",
+    "hq": "NL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "greenchoice",
+    "name": "Greenchoice",
+    "hq": "NL",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "holded",
+    "name": "Holded",
+    "hq": "ES",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "institutminestelecom",
+    "name": "IMT (Institut Mines-Télécom)",
+    "hq": "FR",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "rebuy",
+    "name": "reBuy",
+    "hq": "DE",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "tether",
+    "name": "Tether",
+    "hq": "SV",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "slug": "vandebron",
+    "name": "Vandebron",
+    "hq": "NL",
+    "verifiedAt": "2026-12-18"
+  }
+]

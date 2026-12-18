@@ -1,0 +1,158 @@
+{
+ "id": "744000167882248",
+ "name": "Senior IT Business Analyst [Procurement]",
+ "uuid": "67578d63-c066-40a8-814a-040ce72c82fc",
+ "jobId": "b3739356-0b7a-4dfb-bbef-b14ca992b3cc",
+ "jobAdId": "4a95593f-4227-41bb-a366-03120e2ca29e",
+ "defaultJobAd": false,
+ "refNumber": "REF32569B",
+ "company": {
+  "name": "Ubisoft",
+  "identifier": "Ubisoft2"
+ },
+ "location": {
+  "city": "Bucharest",
+  "region": "Bucharest",
+  "country": "ro",
+  "remote": false,
+  "hybrid": false,
+  "latitude": "44.4267674",
+  "longitude": "26.1025384",
+  "fullLocation": "Bucharest, Bucharest, Romania"
+ },
+ "customField": [
+  {
+   "fieldId": "56c253c2e4b0cabf01d19d37",
+   "fieldLabel": "Organizational Unit",
+   "valueId": "721c58b3-5e0f-4dca-baba-1c5580c3f39b",
+   "valueLabel": "Ubisoft IT"
+  },
+  {
+   "fieldId": "5bb3995c6d8bc56bc081b87d",
+   "fieldLabel": "Contract",
+   "valueId": "b5a86fc0-2681-4b3c-98b6-b73a4be23ef1",
+   "valueLabel": "Permanent"
+  },
+  {
+   "fieldId": "6ada082b6ae170d3b7d5b0cc",
+   "fieldLabel": "MU/zone work location",
+   "valueId": "08889926-b1db-4491-a364-c178e54f2253",
+   "valueLabel": "Not applicable"
+  },
+  {
+   "fieldId": "68e4ce369c52964c7125078a",
+   "fieldLabel": "Job Family",
+   "valueId": "e3c9e4f4-a983-42c1-acfb-15a77c35f610",
+   "valueLabel": "Information & Systems"
+  },
+  {
+   "fieldId": "56d1aa7ae4b0a07f777a4ef4",
+   "fieldLabel": "Brands",
+   "valueId": "default",
+   "valueLabel": "Ubisoft"
+  },
+  {
+   "fieldId": "6904811aa8fa2db78e2ee2ed",
+   "fieldLabel": "Job  Function",
+   "valueId": "8108a000-6fd1-4d33-9ca6-854a8dbc051d",
+   "valueLabel": "IT Functional"
+  },
+  {
+   "fieldId": "691ca2ee342dfb96e5364508",
+   "fieldLabel": "Reference Job",
+   "valueId": "acd6d467-2014-448d-b2f3-9e7983840067",
+   "valueLabel": "Business Analyst"
+  },
+  {
+   "fieldId": "6a158e3c77b1f5657b57af9d",
+   "fieldLabel": "Management Unit L0&1 (New)",
+   "valueId": "d0730a17-c5b4-4334-8ff0-cc555e31b54d",
+   "valueLabel": "IT & I3D"
+  },
+  {
+   "fieldId": "58b7e4d0e4b09a6d37a0cd8b",
+   "fieldLabel": "Department",
+   "valueId": "13847731",
+   "valueLabel": "Ubisoft"
+  },
+  {
+   "fieldId": "COUNTRY",
+   "fieldLabel": "Country/Region",
+   "valueId": "ro",
+   "valueLabel": "Romania"
+  },
+  {
+   "fieldId": "5937f94ee4b0e8ba74f2a99c",
+   "fieldLabel": "Management Unit L2 (New)",
+   "valueId": "f4b5ad82-6ecd-4cd2-a65d-a2bfd36178db",
+   "valueLabel": "IT"
+  },
+  {
+   "fieldId": "6904797c56f594d5ed50988d",
+   "fieldLabel": "Work flexibility",
+   "valueId": "ccb10278-8410-4710-b0e7-698fc2195139",
+   "valueLabel": "Office-based"
+  },
+  {
+   "fieldId": "5def94650389ad3cc4be9d17",
+   "fieldLabel": "OU sub location (select when applicable)",
+   "valueId": "ca20a399-bb63-491c-9d12-ee438870465d",
+   "valueLabel": "Romania"
+  }
+ ],
+ "releasedDate": "2026-12-18T13:17:30.903Z",
+ "creator": {
+  "name": "",
+  "avatarUrl": ""
+ },
+ "postingUrl": "https://jobs.smartrecruiters.com/Ubisoft2/744000167882248-senior-it-business-analyst-procurement-",
+ "applyUrl": "https://jobs.smartrecruiters.com/Ubisoft2/744000167882248-senior-it-business-analyst-procurement-?oga=true",
+ "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/Ubisoft2/publication/67578d63-c066-40a8-814a-040ce72c82fc?dcr_ci=Ubisoft2",
+ "jobAd": {
+  "sections": {
+   "companyDescription": {
+    "title": "Company Description",
+    "text": "<p>Ubisoft is a global leader in gaming with teams across the world creating original and memorable gaming experiences, from Assassin’s Creed, Rainbow Six, to Just Dance and more. We believe diverse perspectives help both players and teams thrive. If you’re passionate about innovation and pushing en"
+   },
+   "jobDescription": {
+    "title": "Job Description",
+    "text": "<p>Working within the IT Business Applications department, the <strong>Senior&#xa0;IT Business Analyst – Procurement</strong> acts as a bridge between business and technical teams, translating business needs into effective and sustainable IT solutions.</p><p>The role focuses on Procurement processes"
+   },
+   "qualifications": {
+    "title": "Qualifications",
+    "text": "<p><strong>What you'll do:</strong></p><ul><li>Previous experience in&#xa0;IT Business Analysis or a similar role.</li><li>Experience with ERP systems or complex, interconnected business applications.</li><li>Good understanding of Procurement and Procure-to-Pay (P2P) processes.</li><li>Experience in"
+   },
+   "additionalInformation": {
+    "title": "Additional Information",
+    "text": "<p><strong>What do we offer benefits wise? &#xa0;</strong></p><ul><li>Meal tickets with value of 30 ron/day</li><li>Access to private medical system and special subscription rates for family members</li><li>On site medical support</li><li>World Class subscription</li><li>Comprehensive wellbeing prog"
+   }
+  }
+ },
+ "active": true,
+ "visibility": "PUBLIC",
+ "industry": {
+  "id": "computer_games",
+  "label": "Computer Games"
+ },
+ "function": {
+  "id": "information_technology",
+  "label": "Information Technology"
+ },
+ "department": {
+  "id": 13847731,
+  "label": "Ubisoft"
+ },
+ "experienceLevel": {
+  "id": "mid_senior_level",
+  "label": "Mid-Senior Level"
+ },
+ "typeOfEmployment": {
+  "id": "permanent",
+  "label": "Full-time"
+ },
+ "language": {
+  "code": "en",
+  "label": "English",
+  "labelNative": "English (US)"
+ }
+}
